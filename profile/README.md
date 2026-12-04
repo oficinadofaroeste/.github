@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.png" alt="Oficina Core - framework de RedM"></p>
+<p align="center"><img src="banner.webp" alt="Oficina Core - framework de RedM"></p>
 
 # Oficina Core
 
